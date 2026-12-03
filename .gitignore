@@ -1,0 +1,13 @@
+# Python bytecode and environments
+__pycache__/
+*.py[cod]
+.venv/
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Large source data and generated raster products
+/data/raw/
+/data/processed/
